@@ -287,7 +287,7 @@ Los datos incluyen ventas históricas de productos tecnológicos como:
 
 ## 📝 Licencia
 
-Este proyecto es de código abierto y disponible para uso educativo y comercial.
+Este proyecto es de código abierto y disponible para uso educativo y comercial, ya que la informacion proporcionada no es real.
 
 ---
 
