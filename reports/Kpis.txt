@@ -1,0 +1,4 @@
+===== KPIs =====
+Ventas Totales: $25,774,150.00
+Cantidad Vendida: 5395
+Ticket Promedio: $25,774.15

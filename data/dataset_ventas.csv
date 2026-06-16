@@ -1,0 +1,1001 @@
+Fecha,Producto,Cantidad,Sucursal,Categoria,Precio,Venta_Total
+2025-01-01,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2025-01-02,Monitor,1,Guadalajara,Pantallas,4500,4500
+2025-01-03,Impresora,9,Guadalajara,Perifericos,3200,28800
+2025-01-04,Disco SSD,1,Monterrey,Almacenamiento,1500,1500
+2025-01-05,Teclado,5,Guadalajara,Accesorios,700,3500
+2025-01-06,Memoria RAM,4,Guadalajara,Componentes,1200,4800
+2025-01-07,Impresora,3,Guadalajara,Perifericos,3200,9600
+2025-01-08,Impresora,6,Guadalajara,Perifericos,3200,19200
+2025-01-09,Disco SSD,2,Monterrey,Almacenamiento,1500,3000
+2025-01-10,Mouse,3,Guadalajara,Accesorios,350,1050
+2025-01-11,Teclado,5,Guadalajara,Accesorios,700,3500
+2025-01-12,Disco SSD,9,Monterrey,Almacenamiento,1500,13500
+2025-01-13,Teclado,2,Ciudad de México,Accesorios,700,1400
+2025-01-14,Teclado,10,Monterrey,Accesorios,700,7000
+2025-01-15,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2025-01-16,Impresora,2,Monterrey,Perifericos,3200,6400
+2025-01-17,Monitor,5,Monterrey,Pantallas,4500,22500
+2025-01-18,Memoria RAM,7,Guadalajara,Componentes,1200,8400
+2025-01-19,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2025-01-20,Teclado,1,Guadalajara,Accesorios,700,700
+2025-01-21,Tablet,6,Ciudad de México,Moviles,8500,51000
+2025-01-22,Impresora,1,Monterrey,Perifericos,3200,3200
+2025-01-23,Mouse,2,Monterrey,Accesorios,350,700
+2025-01-24,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2025-01-25,Monitor,5,Guadalajara,Pantallas,4500,22500
+2025-01-26,Tablet,10,Guadalajara,Moviles,8500,85000
+2025-01-27,Tablet,9,Guadalajara,Moviles,8500,76500
+2025-01-28,Mouse,6,Guadalajara,Accesorios,350,2100
+2025-01-29,Memoria RAM,1,Monterrey,Componentes,1200,1200
+2025-01-30,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-01-31,Impresora,2,Monterrey,Perifericos,3200,6400
+2025-02-01,Laptop,9,Monterrey,Computadoras,18000,162000
+2025-02-02,Monitor,3,Monterrey,Pantallas,4500,13500
+2025-02-03,Mouse,1,Guadalajara,Accesorios,350,350
+2025-02-04,Tablet,5,Guadalajara,Moviles,8500,42500
+2025-02-05,Impresora,7,Guadalajara,Perifericos,3200,22400
+2025-02-06,Monitor,6,Guadalajara,Pantallas,4500,27000
+2025-02-07,Laptop,1,Monterrey,Computadoras,18000,18000
+2025-02-08,Laptop,5,Monterrey,Computadoras,18000,90000
+2025-02-09,Teclado,5,Monterrey,Accesorios,700,3500
+2025-02-10,Teclado,6,Ciudad de México,Accesorios,700,4200
+2025-02-11,Disco SSD,3,Guadalajara,Almacenamiento,1500,4500
+2025-02-12,Mouse,5,Guadalajara,Accesorios,350,1750
+2025-02-13,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2025-02-14,Monitor,5,Guadalajara,Pantallas,4500,22500
+2025-02-15,Monitor,5,Guadalajara,Pantallas,4500,22500
+2025-02-16,Memoria RAM,5,Monterrey,Componentes,1200,6000
+2025-02-17,Disco SSD,10,Ciudad de México,Almacenamiento,1500,15000
+2025-02-18,Tablet,10,Ciudad de México,Moviles,8500,85000
+2025-02-19,Tablet,3,Ciudad de México,Moviles,8500,25500
+2025-02-20,Disco SSD,1,Monterrey,Almacenamiento,1500,1500
+2025-02-21,Tablet,5,Guadalajara,Moviles,8500,42500
+2025-02-22,Teclado,9,Monterrey,Accesorios,700,6300
+2025-02-23,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-02-24,Disco SSD,3,Guadalajara,Almacenamiento,1500,4500
+2025-02-25,Monitor,4,Ciudad de México,Pantallas,4500,18000
+2025-02-26,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2025-02-27,Laptop,1,Monterrey,Computadoras,18000,18000
+2025-02-28,Teclado,8,Ciudad de México,Accesorios,700,5600
+2025-03-01,Impresora,2,Monterrey,Perifericos,3200,6400
+2025-03-02,Teclado,8,Monterrey,Accesorios,700,5600
+2025-03-03,Disco SSD,7,Guadalajara,Almacenamiento,1500,10500
+2025-03-04,Impresora,10,Guadalajara,Perifericos,3200,32000
+2025-03-05,Laptop,10,Guadalajara,Computadoras,18000,180000
+2025-03-06,Disco SSD,2,Monterrey,Almacenamiento,1500,3000
+2025-03-07,Mouse,6,Guadalajara,Accesorios,350,2100
+2025-03-08,Monitor,6,Ciudad de México,Pantallas,4500,27000
+2025-03-09,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2025-03-10,Monitor,2,Monterrey,Pantallas,4500,9000
+2025-03-11,Tablet,1,Monterrey,Moviles,8500,8500
+2025-03-12,Mouse,6,Guadalajara,Accesorios,350,2100
+2025-03-13,Mouse,5,Monterrey,Accesorios,350,1750
+2025-03-14,Laptop,9,Monterrey,Computadoras,18000,162000
+2025-03-15,Mouse,1,Ciudad de México,Accesorios,350,350
+2025-03-16,Impresora,7,Ciudad de México,Perifericos,3200,22400
+2025-03-17,Mouse,5,Guadalajara,Accesorios,350,1750
+2025-03-18,Monitor,5,Monterrey,Pantallas,4500,22500
+2025-03-19,Monitor,2,Monterrey,Pantallas,4500,9000
+2025-03-20,Disco SSD,3,Ciudad de México,Almacenamiento,1500,4500
+2025-03-21,Monitor,7,Monterrey,Pantallas,4500,31500
+2025-03-22,Disco SSD,6,Ciudad de México,Almacenamiento,1500,9000
+2025-03-23,Monitor,2,Guadalajara,Pantallas,4500,9000
+2025-03-24,Impresora,6,Ciudad de México,Perifericos,3200,19200
+2025-03-25,Memoria RAM,2,Monterrey,Componentes,1200,2400
+2025-03-26,Disco SSD,2,Guadalajara,Almacenamiento,1500,3000
+2025-03-27,Teclado,2,Ciudad de México,Accesorios,700,1400
+2025-03-28,Tablet,3,Ciudad de México,Moviles,8500,25500
+2025-03-29,Laptop,2,Guadalajara,Computadoras,18000,36000
+2025-03-30,Monitor,4,Guadalajara,Pantallas,4500,18000
+2025-03-31,Mouse,9,Ciudad de México,Accesorios,350,3150
+2025-04-01,Memoria RAM,6,Monterrey,Componentes,1200,7200
+2025-04-02,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2025-04-03,Mouse,8,Guadalajara,Accesorios,350,2800
+2025-04-04,Tablet,7,Ciudad de México,Moviles,8500,59500
+2025-04-05,Tablet,10,Guadalajara,Moviles,8500,85000
+2025-04-06,Tablet,3,Guadalajara,Moviles,8500,25500
+2025-04-07,Mouse,1,Monterrey,Accesorios,350,350
+2025-04-08,Monitor,5,Guadalajara,Pantallas,4500,22500
+2025-04-09,Tablet,4,Guadalajara,Moviles,8500,34000
+2025-04-10,Impresora,10,Monterrey,Perifericos,3200,32000
+2025-04-11,Disco SSD,8,Guadalajara,Almacenamiento,1500,12000
+2025-04-12,Mouse,1,Monterrey,Accesorios,350,350
+2025-04-13,Mouse,10,Monterrey,Accesorios,350,3500
+2025-04-14,Monitor,1,Guadalajara,Pantallas,4500,4500
+2025-04-15,Mouse,4,Guadalajara,Accesorios,350,1400
+2025-04-16,Mouse,8,Ciudad de México,Accesorios,350,2800
+2025-04-17,Tablet,5,Monterrey,Moviles,8500,42500
+2025-04-18,Monitor,2,Ciudad de México,Pantallas,4500,9000
+2025-04-19,Tablet,6,Guadalajara,Moviles,8500,51000
+2025-04-20,Disco SSD,5,Ciudad de México,Almacenamiento,1500,7500
+2025-04-21,Memoria RAM,2,Monterrey,Componentes,1200,2400
+2025-04-22,Disco SSD,3,Ciudad de México,Almacenamiento,1500,4500
+2025-04-23,Memoria RAM,9,Monterrey,Componentes,1200,10800
+2025-04-24,Tablet,7,Guadalajara,Moviles,8500,59500
+2025-04-25,Disco SSD,7,Guadalajara,Almacenamiento,1500,10500
+2025-04-26,Monitor,6,Monterrey,Pantallas,4500,27000
+2025-04-27,Laptop,8,Guadalajara,Computadoras,18000,144000
+2025-04-28,Tablet,4,Guadalajara,Moviles,8500,34000
+2025-04-29,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2025-04-30,Impresora,4,Guadalajara,Perifericos,3200,12800
+2025-05-01,Memoria RAM,8,Monterrey,Componentes,1200,9600
+2025-05-02,Impresora,9,Ciudad de México,Perifericos,3200,28800
+2025-05-03,Mouse,3,Ciudad de México,Accesorios,350,1050
+2025-05-04,Disco SSD,3,Guadalajara,Almacenamiento,1500,4500
+2025-05-05,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2025-05-06,Memoria RAM,10,Ciudad de México,Componentes,1200,12000
+2025-05-07,Mouse,3,Guadalajara,Accesorios,350,1050
+2025-05-08,Laptop,3,Guadalajara,Computadoras,18000,54000
+2025-05-09,Monitor,5,Ciudad de México,Pantallas,4500,22500
+2025-05-10,Monitor,5,Monterrey,Pantallas,4500,22500
+2025-05-11,Monitor,2,Guadalajara,Pantallas,4500,9000
+2025-05-12,Impresora,10,Monterrey,Perifericos,3200,32000
+2025-05-13,Laptop,6,Ciudad de México,Computadoras,18000,108000
+2025-05-14,Impresora,5,Guadalajara,Perifericos,3200,16000
+2025-05-15,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2025-05-16,Impresora,1,Guadalajara,Perifericos,3200,3200
+2025-05-17,Laptop,5,Ciudad de México,Computadoras,18000,90000
+2025-05-18,Laptop,9,Monterrey,Computadoras,18000,162000
+2025-05-19,Disco SSD,10,Ciudad de México,Almacenamiento,1500,15000
+2025-05-20,Laptop,2,Ciudad de México,Computadoras,18000,36000
+2025-05-21,Memoria RAM,1,Guadalajara,Componentes,1200,1200
+2025-05-22,Laptop,10,Monterrey,Computadoras,18000,180000
+2025-05-23,Monitor,9,Ciudad de México,Pantallas,4500,40500
+2025-05-24,Memoria RAM,10,Ciudad de México,Componentes,1200,12000
+2025-05-25,Memoria RAM,9,Monterrey,Componentes,1200,10800
+2025-05-26,Disco SSD,9,Ciudad de México,Almacenamiento,1500,13500
+2025-05-27,Teclado,6,Ciudad de México,Accesorios,700,4200
+2025-05-28,Teclado,8,Monterrey,Accesorios,700,5600
+2025-05-29,Laptop,1,Monterrey,Computadoras,18000,18000
+2025-05-30,Memoria RAM,10,Monterrey,Componentes,1200,12000
+2025-05-31,Teclado,4,Monterrey,Accesorios,700,2800
+2025-06-01,Teclado,1,Guadalajara,Accesorios,700,700
+2025-06-02,Laptop,8,Monterrey,Computadoras,18000,144000
+2025-06-03,Teclado,1,Guadalajara,Accesorios,700,700
+2025-06-04,Impresora,3,Guadalajara,Perifericos,3200,9600
+2025-06-05,Mouse,4,Guadalajara,Accesorios,350,1400
+2025-06-06,Disco SSD,8,Ciudad de México,Almacenamiento,1500,12000
+2025-06-07,Mouse,6,Guadalajara,Accesorios,350,2100
+2025-06-08,Laptop,10,Guadalajara,Computadoras,18000,180000
+2025-06-09,Monitor,7,Ciudad de México,Pantallas,4500,31500
+2025-06-10,Disco SSD,8,Ciudad de México,Almacenamiento,1500,12000
+2025-06-11,Laptop,2,Ciudad de México,Computadoras,18000,36000
+2025-06-12,Memoria RAM,10,Monterrey,Componentes,1200,12000
+2025-06-13,Monitor,8,Ciudad de México,Pantallas,4500,36000
+2025-06-14,Mouse,3,Ciudad de México,Accesorios,350,1050
+2025-06-15,Laptop,7,Guadalajara,Computadoras,18000,126000
+2025-06-16,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2025-06-17,Disco SSD,7,Monterrey,Almacenamiento,1500,10500
+2025-06-18,Disco SSD,2,Ciudad de México,Almacenamiento,1500,3000
+2025-06-19,Tablet,10,Monterrey,Moviles,8500,85000
+2025-06-20,Memoria RAM,6,Ciudad de México,Componentes,1200,7200
+2025-06-21,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2025-06-22,Teclado,3,Ciudad de México,Accesorios,700,2100
+2025-06-23,Monitor,9,Ciudad de México,Pantallas,4500,40500
+2025-06-24,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2025-06-25,Tablet,5,Monterrey,Moviles,8500,42500
+2025-06-26,Teclado,10,Guadalajara,Accesorios,700,7000
+2025-06-27,Teclado,7,Monterrey,Accesorios,700,4900
+2025-06-28,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2025-06-29,Teclado,1,Guadalajara,Accesorios,700,700
+2025-06-30,Impresora,7,Guadalajara,Perifericos,3200,22400
+2025-07-01,Disco SSD,6,Guadalajara,Almacenamiento,1500,9000
+2025-07-02,Tablet,10,Ciudad de México,Moviles,8500,85000
+2025-07-03,Teclado,9,Monterrey,Accesorios,700,6300
+2025-07-04,Laptop,1,Ciudad de México,Computadoras,18000,18000
+2025-07-05,Impresora,4,Guadalajara,Perifericos,3200,12800
+2025-07-06,Mouse,9,Ciudad de México,Accesorios,350,3150
+2025-07-07,Disco SSD,4,Ciudad de México,Almacenamiento,1500,6000
+2025-07-08,Disco SSD,10,Monterrey,Almacenamiento,1500,15000
+2025-07-09,Tablet,3,Monterrey,Moviles,8500,25500
+2025-07-10,Disco SSD,9,Guadalajara,Almacenamiento,1500,13500
+2025-07-11,Teclado,2,Ciudad de México,Accesorios,700,1400
+2025-07-12,Laptop,4,Ciudad de México,Computadoras,18000,72000
+2025-07-13,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2025-07-14,Disco SSD,2,Ciudad de México,Almacenamiento,1500,3000
+2025-07-15,Mouse,8,Ciudad de México,Accesorios,350,2800
+2025-07-16,Mouse,8,Ciudad de México,Accesorios,350,2800
+2025-07-17,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-07-18,Impresora,3,Guadalajara,Perifericos,3200,9600
+2025-07-19,Teclado,10,Guadalajara,Accesorios,700,7000
+2025-07-20,Disco SSD,9,Ciudad de México,Almacenamiento,1500,13500
+2025-07-21,Memoria RAM,5,Guadalajara,Componentes,1200,6000
+2025-07-22,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2025-07-23,Laptop,4,Monterrey,Computadoras,18000,72000
+2025-07-24,Monitor,10,Guadalajara,Pantallas,4500,45000
+2025-07-25,Impresora,2,Guadalajara,Perifericos,3200,6400
+2025-07-26,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2025-07-27,Monitor,6,Guadalajara,Pantallas,4500,27000
+2025-07-28,Tablet,5,Ciudad de México,Moviles,8500,42500
+2025-07-29,Impresora,9,Ciudad de México,Perifericos,3200,28800
+2025-07-30,Disco SSD,1,Monterrey,Almacenamiento,1500,1500
+2025-07-31,Disco SSD,5,Monterrey,Almacenamiento,1500,7500
+2025-08-01,Impresora,6,Monterrey,Perifericos,3200,19200
+2025-08-02,Disco SSD,5,Monterrey,Almacenamiento,1500,7500
+2025-08-03,Teclado,6,Guadalajara,Accesorios,700,4200
+2025-08-04,Impresora,6,Monterrey,Perifericos,3200,19200
+2025-08-05,Monitor,7,Guadalajara,Pantallas,4500,31500
+2025-08-06,Impresora,4,Monterrey,Perifericos,3200,12800
+2025-08-07,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2025-08-08,Disco SSD,7,Ciudad de México,Almacenamiento,1500,10500
+2025-08-09,Teclado,9,Guadalajara,Accesorios,700,6300
+2025-08-10,Teclado,7,Guadalajara,Accesorios,700,4900
+2025-08-11,Tablet,3,Monterrey,Moviles,8500,25500
+2025-08-12,Monitor,3,Guadalajara,Pantallas,4500,13500
+2025-08-13,Mouse,8,Ciudad de México,Accesorios,350,2800
+2025-08-14,Mouse,5,Ciudad de México,Accesorios,350,1750
+2025-08-15,Impresora,4,Monterrey,Perifericos,3200,12800
+2025-08-16,Tablet,8,Ciudad de México,Moviles,8500,68000
+2025-08-17,Laptop,6,Guadalajara,Computadoras,18000,108000
+2025-08-18,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2025-08-19,Tablet,4,Monterrey,Moviles,8500,34000
+2025-08-20,Monitor,4,Guadalajara,Pantallas,4500,18000
+2025-08-21,Monitor,6,Monterrey,Pantallas,4500,27000
+2025-08-22,Monitor,6,Guadalajara,Pantallas,4500,27000
+2025-08-23,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2025-08-24,Monitor,8,Monterrey,Pantallas,4500,36000
+2025-08-25,Tablet,6,Monterrey,Moviles,8500,51000
+2025-08-26,Tablet,3,Guadalajara,Moviles,8500,25500
+2025-08-27,Teclado,9,Monterrey,Accesorios,700,6300
+2025-08-28,Memoria RAM,2,Guadalajara,Componentes,1200,2400
+2025-08-29,Mouse,8,Guadalajara,Accesorios,350,2800
+2025-08-30,Disco SSD,10,Guadalajara,Almacenamiento,1500,15000
+2025-08-31,Monitor,3,Guadalajara,Pantallas,4500,13500
+2025-09-01,Laptop,5,Ciudad de México,Computadoras,18000,90000
+2025-09-02,Disco SSD,6,Guadalajara,Almacenamiento,1500,9000
+2025-09-03,Tablet,10,Monterrey,Moviles,8500,85000
+2025-09-04,Laptop,6,Ciudad de México,Computadoras,18000,108000
+2025-09-05,Laptop,4,Monterrey,Computadoras,18000,72000
+2025-09-06,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2025-09-07,Teclado,4,Guadalajara,Accesorios,700,2800
+2025-09-08,Tablet,1,Ciudad de México,Moviles,8500,8500
+2025-09-09,Laptop,4,Ciudad de México,Computadoras,18000,72000
+2025-09-10,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-09-11,Impresora,1,Monterrey,Perifericos,3200,3200
+2025-09-12,Laptop,10,Guadalajara,Computadoras,18000,180000
+2025-09-13,Teclado,6,Ciudad de México,Accesorios,700,4200
+2025-09-14,Disco SSD,5,Ciudad de México,Almacenamiento,1500,7500
+2025-09-15,Tablet,4,Ciudad de México,Moviles,8500,34000
+2025-09-16,Memoria RAM,3,Guadalajara,Componentes,1200,3600
+2025-09-17,Teclado,1,Guadalajara,Accesorios,700,700
+2025-09-18,Laptop,6,Guadalajara,Computadoras,18000,108000
+2025-09-19,Tablet,2,Guadalajara,Moviles,8500,17000
+2025-09-20,Impresora,8,Guadalajara,Perifericos,3200,25600
+2025-09-21,Laptop,10,Monterrey,Computadoras,18000,180000
+2025-09-22,Teclado,5,Ciudad de México,Accesorios,700,3500
+2025-09-23,Mouse,7,Ciudad de México,Accesorios,350,2450
+2025-09-24,Monitor,10,Ciudad de México,Pantallas,4500,45000
+2025-09-25,Memoria RAM,2,Ciudad de México,Componentes,1200,2400
+2025-09-26,Disco SSD,8,Ciudad de México,Almacenamiento,1500,12000
+2025-09-27,Teclado,2,Ciudad de México,Accesorios,700,1400
+2025-09-28,Tablet,4,Ciudad de México,Moviles,8500,34000
+2025-09-29,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2025-09-30,Memoria RAM,5,Monterrey,Componentes,1200,6000
+2025-10-01,Memoria RAM,9,Ciudad de México,Componentes,1200,10800
+2025-10-02,Laptop,1,Monterrey,Computadoras,18000,18000
+2025-10-03,Monitor,9,Guadalajara,Pantallas,4500,40500
+2025-10-04,Laptop,8,Ciudad de México,Computadoras,18000,144000
+2025-10-05,Tablet,6,Guadalajara,Moviles,8500,51000
+2025-10-06,Laptop,7,Guadalajara,Computadoras,18000,126000
+2025-10-07,Mouse,3,Guadalajara,Accesorios,350,1050
+2025-10-08,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-10-09,Monitor,5,Guadalajara,Pantallas,4500,22500
+2025-10-10,Tablet,2,Guadalajara,Moviles,8500,17000
+2025-10-11,Disco SSD,5,Guadalajara,Almacenamiento,1500,7500
+2025-10-12,Mouse,8,Ciudad de México,Accesorios,350,2800
+2025-10-13,Teclado,9,Ciudad de México,Accesorios,700,6300
+2025-10-14,Laptop,2,Monterrey,Computadoras,18000,36000
+2025-10-15,Impresora,3,Monterrey,Perifericos,3200,9600
+2025-10-16,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2025-10-17,Memoria RAM,1,Monterrey,Componentes,1200,1200
+2025-10-18,Laptop,8,Ciudad de México,Computadoras,18000,144000
+2025-10-19,Teclado,6,Guadalajara,Accesorios,700,4200
+2025-10-20,Laptop,8,Guadalajara,Computadoras,18000,144000
+2025-10-21,Mouse,9,Monterrey,Accesorios,350,3150
+2025-10-22,Mouse,5,Ciudad de México,Accesorios,350,1750
+2025-10-23,Monitor,3,Ciudad de México,Pantallas,4500,13500
+2025-10-24,Tablet,5,Monterrey,Moviles,8500,42500
+2025-10-25,Disco SSD,5,Ciudad de México,Almacenamiento,1500,7500
+2025-10-26,Impresora,5,Guadalajara,Perifericos,3200,16000
+2025-10-27,Memoria RAM,3,Monterrey,Componentes,1200,3600
+2025-10-28,Laptop,10,Monterrey,Computadoras,18000,180000
+2025-10-29,Laptop,4,Ciudad de México,Computadoras,18000,72000
+2025-10-30,Teclado,9,Monterrey,Accesorios,700,6300
+2025-10-31,Tablet,10,Ciudad de México,Moviles,8500,85000
+2025-11-01,Mouse,9,Ciudad de México,Accesorios,350,3150
+2025-11-02,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2025-11-03,Monitor,8,Ciudad de México,Pantallas,4500,36000
+2025-11-04,Mouse,8,Ciudad de México,Accesorios,350,2800
+2025-11-05,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2025-11-06,Tablet,8,Guadalajara,Moviles,8500,68000
+2025-11-07,Memoria RAM,3,Guadalajara,Componentes,1200,3600
+2025-11-08,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2025-11-09,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-11-10,Disco SSD,7,Guadalajara,Almacenamiento,1500,10500
+2025-11-11,Teclado,1,Guadalajara,Accesorios,700,700
+2025-11-12,Memoria RAM,9,Guadalajara,Componentes,1200,10800
+2025-11-13,Teclado,1,Guadalajara,Accesorios,700,700
+2025-11-14,Laptop,1,Guadalajara,Computadoras,18000,18000
+2025-11-15,Disco SSD,7,Ciudad de México,Almacenamiento,1500,10500
+2025-11-16,Tablet,2,Monterrey,Moviles,8500,17000
+2025-11-17,Memoria RAM,5,Ciudad de México,Componentes,1200,6000
+2025-11-18,Impresora,8,Guadalajara,Perifericos,3200,25600
+2025-11-19,Monitor,8,Guadalajara,Pantallas,4500,36000
+2025-11-20,Mouse,3,Guadalajara,Accesorios,350,1050
+2025-11-21,Tablet,7,Ciudad de México,Moviles,8500,59500
+2025-11-22,Tablet,3,Ciudad de México,Moviles,8500,25500
+2025-11-23,Teclado,6,Guadalajara,Accesorios,700,4200
+2025-11-24,Disco SSD,6,Ciudad de México,Almacenamiento,1500,9000
+2025-11-25,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2025-11-26,Memoria RAM,7,Guadalajara,Componentes,1200,8400
+2025-11-27,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2025-11-28,Laptop,8,Monterrey,Computadoras,18000,144000
+2025-11-29,Monitor,10,Monterrey,Pantallas,4500,45000
+2025-11-30,Teclado,4,Monterrey,Accesorios,700,2800
+2025-12-01,Tablet,1,Monterrey,Moviles,8500,8500
+2025-12-02,Memoria RAM,4,Guadalajara,Componentes,1200,4800
+2025-12-03,Impresora,7,Guadalajara,Perifericos,3200,22400
+2025-12-04,Teclado,4,Guadalajara,Accesorios,700,2800
+2025-12-05,Monitor,6,Monterrey,Pantallas,4500,27000
+2025-12-06,Monitor,9,Monterrey,Pantallas,4500,40500
+2025-12-07,Teclado,1,Ciudad de México,Accesorios,700,700
+2025-12-08,Monitor,5,Ciudad de México,Pantallas,4500,22500
+2025-12-09,Teclado,7,Monterrey,Accesorios,700,4900
+2025-12-10,Mouse,1,Monterrey,Accesorios,350,350
+2025-12-11,Teclado,4,Monterrey,Accesorios,700,2800
+2025-12-12,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2025-12-13,Teclado,2,Ciudad de México,Accesorios,700,1400
+2025-12-14,Monitor,10,Monterrey,Pantallas,4500,45000
+2025-12-15,Memoria RAM,5,Ciudad de México,Componentes,1200,6000
+2025-12-16,Disco SSD,10,Monterrey,Almacenamiento,1500,15000
+2025-12-17,Monitor,1,Monterrey,Pantallas,4500,4500
+2025-12-18,Laptop,6,Monterrey,Computadoras,18000,108000
+2025-12-19,Laptop,6,Ciudad de México,Computadoras,18000,108000
+2025-12-20,Memoria RAM,4,Ciudad de México,Componentes,1200,4800
+2025-12-21,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2025-12-22,Disco SSD,4,Monterrey,Almacenamiento,1500,6000
+2025-12-23,Mouse,8,Guadalajara,Accesorios,350,2800
+2025-12-24,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2025-12-25,Laptop,5,Ciudad de México,Computadoras,18000,90000
+2025-12-26,Teclado,4,Ciudad de México,Accesorios,700,2800
+2025-12-27,Monitor,2,Guadalajara,Pantallas,4500,9000
+2025-12-28,Laptop,3,Monterrey,Computadoras,18000,54000
+2025-12-29,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2025-12-30,Mouse,4,Monterrey,Accesorios,350,1400
+2025-12-31,Disco SSD,4,Monterrey,Almacenamiento,1500,6000
+2026-01-01,Disco SSD,10,Guadalajara,Almacenamiento,1500,15000
+2026-01-02,Tablet,5,Guadalajara,Moviles,8500,42500
+2026-01-03,Mouse,4,Guadalajara,Accesorios,350,1400
+2026-01-04,Teclado,10,Guadalajara,Accesorios,700,7000
+2026-01-05,Disco SSD,8,Ciudad de México,Almacenamiento,1500,12000
+2026-01-06,Monitor,6,Ciudad de México,Pantallas,4500,27000
+2026-01-07,Memoria RAM,6,Guadalajara,Componentes,1200,7200
+2026-01-08,Mouse,8,Ciudad de México,Accesorios,350,2800
+2026-01-09,Memoria RAM,7,Guadalajara,Componentes,1200,8400
+2026-01-10,Laptop,10,Monterrey,Computadoras,18000,180000
+2026-01-11,Monitor,10,Monterrey,Pantallas,4500,45000
+2026-01-12,Monitor,8,Monterrey,Pantallas,4500,36000
+2026-01-13,Laptop,2,Guadalajara,Computadoras,18000,36000
+2026-01-14,Mouse,9,Monterrey,Accesorios,350,3150
+2026-01-15,Laptop,1,Ciudad de México,Computadoras,18000,18000
+2026-01-16,Memoria RAM,8,Monterrey,Componentes,1200,9600
+2026-01-17,Tablet,4,Monterrey,Moviles,8500,34000
+2026-01-18,Monitor,4,Monterrey,Pantallas,4500,18000
+2026-01-19,Impresora,5,Ciudad de México,Perifericos,3200,16000
+2026-01-20,Impresora,8,Guadalajara,Perifericos,3200,25600
+2026-01-21,Memoria RAM,5,Ciudad de México,Componentes,1200,6000
+2026-01-22,Teclado,8,Guadalajara,Accesorios,700,5600
+2026-01-23,Disco SSD,10,Guadalajara,Almacenamiento,1500,15000
+2026-01-24,Laptop,1,Monterrey,Computadoras,18000,18000
+2026-01-25,Laptop,10,Guadalajara,Computadoras,18000,180000
+2026-01-26,Teclado,9,Ciudad de México,Accesorios,700,6300
+2026-01-27,Teclado,6,Ciudad de México,Accesorios,700,4200
+2026-01-28,Memoria RAM,3,Guadalajara,Componentes,1200,3600
+2026-01-29,Memoria RAM,8,Monterrey,Componentes,1200,9600
+2026-01-30,Teclado,9,Monterrey,Accesorios,700,6300
+2026-01-31,Monitor,6,Ciudad de México,Pantallas,4500,27000
+2026-02-01,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2026-02-02,Tablet,1,Guadalajara,Moviles,8500,8500
+2026-02-03,Memoria RAM,5,Guadalajara,Componentes,1200,6000
+2026-02-04,Laptop,5,Ciudad de México,Computadoras,18000,90000
+2026-02-05,Memoria RAM,10,Guadalajara,Componentes,1200,12000
+2026-02-06,Monitor,4,Ciudad de México,Pantallas,4500,18000
+2026-02-07,Teclado,6,Guadalajara,Accesorios,700,4200
+2026-02-08,Laptop,7,Ciudad de México,Computadoras,18000,126000
+2026-02-09,Memoria RAM,9,Monterrey,Componentes,1200,10800
+2026-02-10,Monitor,1,Guadalajara,Pantallas,4500,4500
+2026-02-11,Tablet,6,Guadalajara,Moviles,8500,51000
+2026-02-12,Memoria RAM,7,Ciudad de México,Componentes,1200,8400
+2026-02-13,Monitor,3,Ciudad de México,Pantallas,4500,13500
+2026-02-14,Tablet,8,Guadalajara,Moviles,8500,68000
+2026-02-15,Teclado,5,Ciudad de México,Accesorios,700,3500
+2026-02-16,Memoria RAM,9,Guadalajara,Componentes,1200,10800
+2026-02-17,Tablet,5,Monterrey,Moviles,8500,42500
+2026-02-18,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2026-02-19,Teclado,10,Guadalajara,Accesorios,700,7000
+2026-02-20,Laptop,4,Monterrey,Computadoras,18000,72000
+2026-02-21,Impresora,9,Monterrey,Perifericos,3200,28800
+2026-02-22,Mouse,5,Guadalajara,Accesorios,350,1750
+2026-02-23,Memoria RAM,10,Ciudad de México,Componentes,1200,12000
+2026-02-24,Tablet,9,Guadalajara,Moviles,8500,76500
+2026-02-25,Mouse,3,Monterrey,Accesorios,350,1050
+2026-02-26,Mouse,4,Guadalajara,Accesorios,350,1400
+2026-02-27,Tablet,9,Ciudad de México,Moviles,8500,76500
+2026-02-28,Teclado,10,Monterrey,Accesorios,700,7000
+2026-03-01,Memoria RAM,6,Guadalajara,Componentes,1200,7200
+2026-03-02,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2026-03-03,Laptop,7,Monterrey,Computadoras,18000,126000
+2026-03-04,Monitor,2,Ciudad de México,Pantallas,4500,9000
+2026-03-05,Laptop,2,Monterrey,Computadoras,18000,36000
+2026-03-06,Monitor,1,Guadalajara,Pantallas,4500,4500
+2026-03-07,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2026-03-08,Tablet,6,Monterrey,Moviles,8500,51000
+2026-03-09,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2026-03-10,Memoria RAM,9,Ciudad de México,Componentes,1200,10800
+2026-03-11,Monitor,7,Guadalajara,Pantallas,4500,31500
+2026-03-12,Memoria RAM,4,Ciudad de México,Componentes,1200,4800
+2026-03-13,Memoria RAM,6,Monterrey,Componentes,1200,7200
+2026-03-14,Memoria RAM,5,Monterrey,Componentes,1200,6000
+2026-03-15,Disco SSD,8,Monterrey,Almacenamiento,1500,12000
+2026-03-16,Teclado,1,Monterrey,Accesorios,700,700
+2026-03-17,Laptop,1,Guadalajara,Computadoras,18000,18000
+2026-03-18,Memoria RAM,6,Ciudad de México,Componentes,1200,7200
+2026-03-19,Laptop,10,Guadalajara,Computadoras,18000,180000
+2026-03-20,Memoria RAM,2,Ciudad de México,Componentes,1200,2400
+2026-03-21,Monitor,5,Ciudad de México,Pantallas,4500,22500
+2026-03-22,Teclado,1,Ciudad de México,Accesorios,700,700
+2026-03-23,Teclado,7,Guadalajara,Accesorios,700,4900
+2026-03-24,Tablet,1,Ciudad de México,Moviles,8500,8500
+2026-03-25,Disco SSD,4,Guadalajara,Almacenamiento,1500,6000
+2026-03-26,Tablet,9,Monterrey,Moviles,8500,76500
+2026-03-27,Tablet,1,Monterrey,Moviles,8500,8500
+2026-03-28,Tablet,4,Ciudad de México,Moviles,8500,34000
+2026-03-29,Tablet,6,Guadalajara,Moviles,8500,51000
+2026-03-30,Tablet,6,Monterrey,Moviles,8500,51000
+2026-03-31,Impresora,8,Guadalajara,Perifericos,3200,25600
+2026-04-01,Teclado,1,Guadalajara,Accesorios,700,700
+2026-04-02,Tablet,7,Ciudad de México,Moviles,8500,59500
+2026-04-03,Memoria RAM,1,Monterrey,Componentes,1200,1200
+2026-04-04,Teclado,7,Ciudad de México,Accesorios,700,4900
+2026-04-05,Teclado,3,Ciudad de México,Accesorios,700,2100
+2026-04-06,Mouse,8,Monterrey,Accesorios,350,2800
+2026-04-07,Impresora,3,Monterrey,Perifericos,3200,9600
+2026-04-08,Tablet,1,Guadalajara,Moviles,8500,8500
+2026-04-09,Laptop,8,Monterrey,Computadoras,18000,144000
+2026-04-10,Monitor,3,Guadalajara,Pantallas,4500,13500
+2026-04-11,Disco SSD,2,Guadalajara,Almacenamiento,1500,3000
+2026-04-12,Memoria RAM,1,Guadalajara,Componentes,1200,1200
+2026-04-13,Laptop,3,Monterrey,Computadoras,18000,54000
+2026-04-14,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2026-04-15,Monitor,2,Guadalajara,Pantallas,4500,9000
+2026-04-16,Impresora,6,Ciudad de México,Perifericos,3200,19200
+2026-04-17,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2026-04-18,Teclado,2,Monterrey,Accesorios,700,1400
+2026-04-19,Monitor,6,Ciudad de México,Pantallas,4500,27000
+2026-04-20,Teclado,3,Ciudad de México,Accesorios,700,2100
+2026-04-21,Memoria RAM,4,Monterrey,Componentes,1200,4800
+2026-04-22,Laptop,1,Guadalajara,Computadoras,18000,18000
+2026-04-23,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2026-04-24,Laptop,7,Monterrey,Computadoras,18000,126000
+2026-04-25,Monitor,7,Ciudad de México,Pantallas,4500,31500
+2026-04-26,Monitor,3,Ciudad de México,Pantallas,4500,13500
+2026-04-27,Tablet,10,Guadalajara,Moviles,8500,85000
+2026-04-28,Impresora,10,Ciudad de México,Perifericos,3200,32000
+2026-04-29,Tablet,3,Monterrey,Moviles,8500,25500
+2026-04-30,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2026-05-01,Tablet,1,Guadalajara,Moviles,8500,8500
+2026-05-02,Teclado,7,Guadalajara,Accesorios,700,4900
+2026-05-03,Monitor,7,Monterrey,Pantallas,4500,31500
+2026-05-04,Laptop,2,Guadalajara,Computadoras,18000,36000
+2026-05-05,Impresora,7,Ciudad de México,Perifericos,3200,22400
+2026-05-06,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2026-05-07,Impresora,1,Monterrey,Perifericos,3200,3200
+2026-05-08,Laptop,9,Guadalajara,Computadoras,18000,162000
+2026-05-09,Tablet,7,Guadalajara,Moviles,8500,59500
+2026-05-10,Impresora,3,Guadalajara,Perifericos,3200,9600
+2026-05-11,Disco SSD,8,Monterrey,Almacenamiento,1500,12000
+2026-05-12,Teclado,7,Guadalajara,Accesorios,700,4900
+2026-05-13,Monitor,8,Guadalajara,Pantallas,4500,36000
+2026-05-14,Laptop,6,Ciudad de México,Computadoras,18000,108000
+2026-05-15,Monitor,9,Monterrey,Pantallas,4500,40500
+2026-05-16,Disco SSD,5,Guadalajara,Almacenamiento,1500,7500
+2026-05-17,Impresora,3,Monterrey,Perifericos,3200,9600
+2026-05-18,Impresora,3,Guadalajara,Perifericos,3200,9600
+2026-05-19,Memoria RAM,1,Guadalajara,Componentes,1200,1200
+2026-05-20,Disco SSD,8,Guadalajara,Almacenamiento,1500,12000
+2026-05-21,Laptop,2,Ciudad de México,Computadoras,18000,36000
+2026-05-22,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2026-05-23,Teclado,8,Ciudad de México,Accesorios,700,5600
+2026-05-24,Memoria RAM,8,Monterrey,Componentes,1200,9600
+2026-05-25,Mouse,4,Monterrey,Accesorios,350,1400
+2026-05-26,Laptop,4,Ciudad de México,Computadoras,18000,72000
+2026-05-27,Mouse,5,Monterrey,Accesorios,350,1750
+2026-05-28,Disco SSD,6,Guadalajara,Almacenamiento,1500,9000
+2026-05-29,Tablet,5,Guadalajara,Moviles,8500,42500
+2026-05-30,Mouse,7,Guadalajara,Accesorios,350,2450
+2026-05-31,Teclado,2,Ciudad de México,Accesorios,700,1400
+2026-06-01,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2026-06-02,Tablet,10,Ciudad de México,Moviles,8500,85000
+2026-06-03,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2026-06-04,Mouse,1,Guadalajara,Accesorios,350,350
+2026-06-05,Memoria RAM,7,Ciudad de México,Componentes,1200,8400
+2026-06-06,Disco SSD,5,Monterrey,Almacenamiento,1500,7500
+2026-06-07,Tablet,3,Monterrey,Moviles,8500,25500
+2026-06-08,Disco SSD,3,Guadalajara,Almacenamiento,1500,4500
+2026-06-09,Mouse,4,Ciudad de México,Accesorios,350,1400
+2026-06-10,Disco SSD,2,Ciudad de México,Almacenamiento,1500,3000
+2026-06-11,Teclado,2,Ciudad de México,Accesorios,700,1400
+2026-06-12,Mouse,1,Guadalajara,Accesorios,350,350
+2026-06-13,Mouse,5,Ciudad de México,Accesorios,350,1750
+2026-06-14,Mouse,4,Guadalajara,Accesorios,350,1400
+2026-06-15,Laptop,10,Guadalajara,Computadoras,18000,180000
+2026-06-16,Memoria RAM,2,Guadalajara,Componentes,1200,2400
+2026-06-17,Laptop,3,Monterrey,Computadoras,18000,54000
+2026-06-18,Laptop,7,Ciudad de México,Computadoras,18000,126000
+2026-06-19,Teclado,7,Ciudad de México,Accesorios,700,4900
+2026-06-20,Tablet,4,Guadalajara,Moviles,8500,34000
+2026-06-21,Memoria RAM,5,Guadalajara,Componentes,1200,6000
+2026-06-22,Disco SSD,5,Ciudad de México,Almacenamiento,1500,7500
+2026-06-23,Impresora,6,Guadalajara,Perifericos,3200,19200
+2026-06-24,Mouse,9,Ciudad de México,Accesorios,350,3150
+2026-06-25,Disco SSD,2,Monterrey,Almacenamiento,1500,3000
+2026-06-26,Mouse,5,Guadalajara,Accesorios,350,1750
+2026-06-27,Teclado,3,Ciudad de México,Accesorios,700,2100
+2026-06-28,Mouse,4,Guadalajara,Accesorios,350,1400
+2026-06-29,Laptop,10,Ciudad de México,Computadoras,18000,180000
+2026-06-30,Memoria RAM,6,Ciudad de México,Componentes,1200,7200
+2026-07-01,Impresora,8,Guadalajara,Perifericos,3200,25600
+2026-07-02,Monitor,1,Monterrey,Pantallas,4500,4500
+2026-07-03,Mouse,10,Ciudad de México,Accesorios,350,3500
+2026-07-04,Disco SSD,8,Ciudad de México,Almacenamiento,1500,12000
+2026-07-05,Laptop,7,Ciudad de México,Computadoras,18000,126000
+2026-07-06,Monitor,1,Monterrey,Pantallas,4500,4500
+2026-07-07,Impresora,2,Monterrey,Perifericos,3200,6400
+2026-07-08,Monitor,3,Guadalajara,Pantallas,4500,13500
+2026-07-09,Laptop,1,Monterrey,Computadoras,18000,18000
+2026-07-10,Memoria RAM,9,Guadalajara,Componentes,1200,10800
+2026-07-11,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2026-07-12,Tablet,2,Monterrey,Moviles,8500,17000
+2026-07-13,Memoria RAM,9,Guadalajara,Componentes,1200,10800
+2026-07-14,Tablet,7,Monterrey,Moviles,8500,59500
+2026-07-15,Monitor,9,Guadalajara,Pantallas,4500,40500
+2026-07-16,Teclado,6,Monterrey,Accesorios,700,4200
+2026-07-17,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2026-07-18,Disco SSD,4,Guadalajara,Almacenamiento,1500,6000
+2026-07-19,Monitor,10,Ciudad de México,Pantallas,4500,45000
+2026-07-20,Mouse,10,Guadalajara,Accesorios,350,3500
+2026-07-21,Mouse,2,Monterrey,Accesorios,350,700
+2026-07-22,Memoria RAM,7,Ciudad de México,Componentes,1200,8400
+2026-07-23,Disco SSD,5,Guadalajara,Almacenamiento,1500,7500
+2026-07-24,Disco SSD,6,Guadalajara,Almacenamiento,1500,9000
+2026-07-25,Tablet,2,Guadalajara,Moviles,8500,17000
+2026-07-26,Teclado,5,Ciudad de México,Accesorios,700,3500
+2026-07-27,Laptop,10,Monterrey,Computadoras,18000,180000
+2026-07-28,Mouse,4,Guadalajara,Accesorios,350,1400
+2026-07-29,Disco SSD,9,Guadalajara,Almacenamiento,1500,13500
+2026-07-30,Tablet,6,Guadalajara,Moviles,8500,51000
+2026-07-31,Impresora,2,Guadalajara,Perifericos,3200,6400
+2026-08-01,Tablet,1,Guadalajara,Moviles,8500,8500
+2026-08-02,Mouse,5,Monterrey,Accesorios,350,1750
+2026-08-03,Mouse,9,Monterrey,Accesorios,350,3150
+2026-08-04,Tablet,6,Guadalajara,Moviles,8500,51000
+2026-08-05,Laptop,10,Ciudad de México,Computadoras,18000,180000
+2026-08-06,Monitor,7,Monterrey,Pantallas,4500,31500
+2026-08-07,Mouse,5,Ciudad de México,Accesorios,350,1750
+2026-08-08,Tablet,10,Monterrey,Moviles,8500,85000
+2026-08-09,Disco SSD,6,Guadalajara,Almacenamiento,1500,9000
+2026-08-10,Tablet,5,Monterrey,Moviles,8500,42500
+2026-08-11,Teclado,9,Guadalajara,Accesorios,700,6300
+2026-08-12,Monitor,6,Monterrey,Pantallas,4500,27000
+2026-08-13,Impresora,8,Guadalajara,Perifericos,3200,25600
+2026-08-14,Laptop,2,Guadalajara,Computadoras,18000,36000
+2026-08-15,Memoria RAM,9,Guadalajara,Componentes,1200,10800
+2026-08-16,Impresora,5,Guadalajara,Perifericos,3200,16000
+2026-08-17,Monitor,7,Ciudad de México,Pantallas,4500,31500
+2026-08-18,Monitor,10,Guadalajara,Pantallas,4500,45000
+2026-08-19,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2026-08-20,Impresora,10,Ciudad de México,Perifericos,3200,32000
+2026-08-21,Disco SSD,5,Guadalajara,Almacenamiento,1500,7500
+2026-08-22,Monitor,10,Ciudad de México,Pantallas,4500,45000
+2026-08-23,Tablet,2,Monterrey,Moviles,8500,17000
+2026-08-24,Impresora,6,Guadalajara,Perifericos,3200,19200
+2026-08-25,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2026-08-26,Monitor,3,Guadalajara,Pantallas,4500,13500
+2026-08-27,Tablet,5,Guadalajara,Moviles,8500,42500
+2026-08-28,Disco SSD,4,Guadalajara,Almacenamiento,1500,6000
+2026-08-29,Teclado,3,Ciudad de México,Accesorios,700,2100
+2026-08-30,Disco SSD,10,Monterrey,Almacenamiento,1500,15000
+2026-08-31,Memoria RAM,5,Monterrey,Componentes,1200,6000
+2026-09-01,Monitor,8,Ciudad de México,Pantallas,4500,36000
+2026-09-02,Memoria RAM,4,Guadalajara,Componentes,1200,4800
+2026-09-03,Impresora,1,Ciudad de México,Perifericos,3200,3200
+2026-09-04,Mouse,7,Ciudad de México,Accesorios,350,2450
+2026-09-05,Monitor,8,Ciudad de México,Pantallas,4500,36000
+2026-09-06,Mouse,3,Guadalajara,Accesorios,350,1050
+2026-09-07,Tablet,6,Ciudad de México,Moviles,8500,51000
+2026-09-08,Teclado,2,Guadalajara,Accesorios,700,1400
+2026-09-09,Laptop,7,Ciudad de México,Computadoras,18000,126000
+2026-09-10,Memoria RAM,8,Monterrey,Componentes,1200,9600
+2026-09-11,Disco SSD,6,Ciudad de México,Almacenamiento,1500,9000
+2026-09-12,Teclado,6,Ciudad de México,Accesorios,700,4200
+2026-09-13,Monitor,5,Monterrey,Pantallas,4500,22500
+2026-09-14,Mouse,8,Guadalajara,Accesorios,350,2800
+2026-09-15,Disco SSD,1,Guadalajara,Almacenamiento,1500,1500
+2026-09-16,Mouse,10,Ciudad de México,Accesorios,350,3500
+2026-09-17,Impresora,4,Monterrey,Perifericos,3200,12800
+2026-09-18,Mouse,4,Guadalajara,Accesorios,350,1400
+2026-09-19,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2026-09-20,Tablet,3,Monterrey,Moviles,8500,25500
+2026-09-21,Disco SSD,4,Guadalajara,Almacenamiento,1500,6000
+2026-09-22,Disco SSD,1,Guadalajara,Almacenamiento,1500,1500
+2026-09-23,Laptop,2,Monterrey,Computadoras,18000,36000
+2026-09-24,Monitor,9,Monterrey,Pantallas,4500,40500
+2026-09-25,Impresora,10,Monterrey,Perifericos,3200,32000
+2026-09-26,Laptop,2,Monterrey,Computadoras,18000,36000
+2026-09-27,Mouse,5,Ciudad de México,Accesorios,350,1750
+2026-09-28,Mouse,9,Monterrey,Accesorios,350,3150
+2026-09-29,Laptop,9,Guadalajara,Computadoras,18000,162000
+2026-09-30,Disco SSD,8,Guadalajara,Almacenamiento,1500,12000
+2026-10-01,Mouse,1,Ciudad de México,Accesorios,350,350
+2026-10-02,Memoria RAM,1,Guadalajara,Componentes,1200,1200
+2026-10-03,Tablet,9,Guadalajara,Moviles,8500,76500
+2026-10-04,Tablet,8,Monterrey,Moviles,8500,68000
+2026-10-05,Memoria RAM,10,Guadalajara,Componentes,1200,12000
+2026-10-06,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2026-10-07,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2026-10-08,Impresora,3,Monterrey,Perifericos,3200,9600
+2026-10-09,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2026-10-10,Laptop,2,Monterrey,Computadoras,18000,36000
+2026-10-11,Memoria RAM,5,Monterrey,Componentes,1200,6000
+2026-10-12,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2026-10-13,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2026-10-14,Memoria RAM,2,Ciudad de México,Componentes,1200,2400
+2026-10-15,Disco SSD,3,Ciudad de México,Almacenamiento,1500,4500
+2026-10-16,Impresora,5,Guadalajara,Perifericos,3200,16000
+2026-10-17,Tablet,1,Guadalajara,Moviles,8500,8500
+2026-10-18,Impresora,1,Monterrey,Perifericos,3200,3200
+2026-10-19,Disco SSD,10,Monterrey,Almacenamiento,1500,15000
+2026-10-20,Teclado,9,Ciudad de México,Accesorios,700,6300
+2026-10-21,Monitor,7,Monterrey,Pantallas,4500,31500
+2026-10-22,Mouse,1,Ciudad de México,Accesorios,350,350
+2026-10-23,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2026-10-24,Teclado,3,Monterrey,Accesorios,700,2100
+2026-10-25,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2026-10-26,Tablet,5,Guadalajara,Moviles,8500,42500
+2026-10-27,Laptop,1,Monterrey,Computadoras,18000,18000
+2026-10-28,Impresora,7,Guadalajara,Perifericos,3200,22400
+2026-10-29,Tablet,5,Monterrey,Moviles,8500,42500
+2026-10-30,Monitor,6,Ciudad de México,Pantallas,4500,27000
+2026-10-31,Impresora,6,Monterrey,Perifericos,3200,19200
+2026-11-01,Disco SSD,8,Guadalajara,Almacenamiento,1500,12000
+2026-11-02,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2026-11-03,Tablet,2,Monterrey,Moviles,8500,17000
+2026-11-04,Tablet,9,Monterrey,Moviles,8500,76500
+2026-11-05,Tablet,10,Monterrey,Moviles,8500,85000
+2026-11-06,Monitor,9,Guadalajara,Pantallas,4500,40500
+2026-11-07,Impresora,10,Guadalajara,Perifericos,3200,32000
+2026-11-08,Monitor,10,Monterrey,Pantallas,4500,45000
+2026-11-09,Memoria RAM,7,Ciudad de México,Componentes,1200,8400
+2026-11-10,Mouse,1,Ciudad de México,Accesorios,350,350
+2026-11-11,Mouse,7,Guadalajara,Accesorios,350,2450
+2026-11-12,Memoria RAM,10,Ciudad de México,Componentes,1200,12000
+2026-11-13,Impresora,5,Guadalajara,Perifericos,3200,16000
+2026-11-14,Disco SSD,6,Monterrey,Almacenamiento,1500,9000
+2026-11-15,Monitor,10,Guadalajara,Pantallas,4500,45000
+2026-11-16,Laptop,7,Guadalajara,Computadoras,18000,126000
+2026-11-17,Tablet,5,Monterrey,Moviles,8500,42500
+2026-11-18,Tablet,7,Ciudad de México,Moviles,8500,59500
+2026-11-19,Impresora,9,Guadalajara,Perifericos,3200,28800
+2026-11-20,Disco SSD,3,Guadalajara,Almacenamiento,1500,4500
+2026-11-21,Mouse,8,Monterrey,Accesorios,350,2800
+2026-11-22,Mouse,2,Ciudad de México,Accesorios,350,700
+2026-11-23,Tablet,7,Guadalajara,Moviles,8500,59500
+2026-11-24,Impresora,2,Monterrey,Perifericos,3200,6400
+2026-11-25,Monitor,4,Guadalajara,Pantallas,4500,18000
+2026-11-26,Mouse,7,Monterrey,Accesorios,350,2450
+2026-11-27,Monitor,3,Ciudad de México,Pantallas,4500,13500
+2026-11-28,Disco SSD,2,Ciudad de México,Almacenamiento,1500,3000
+2026-11-29,Mouse,10,Ciudad de México,Accesorios,350,3500
+2026-11-30,Mouse,7,Ciudad de México,Accesorios,350,2450
+2026-12-01,Teclado,1,Guadalajara,Accesorios,700,700
+2026-12-02,Mouse,8,Guadalajara,Accesorios,350,2800
+2026-12-03,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2026-12-04,Laptop,2,Ciudad de México,Computadoras,18000,36000
+2026-12-05,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2026-12-06,Impresora,5,Guadalajara,Perifericos,3200,16000
+2026-12-07,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2026-12-08,Monitor,10,Ciudad de México,Pantallas,4500,45000
+2026-12-09,Memoria RAM,7,Ciudad de México,Componentes,1200,8400
+2026-12-10,Memoria RAM,7,Monterrey,Componentes,1200,8400
+2026-12-11,Memoria RAM,7,Ciudad de México,Componentes,1200,8400
+2026-12-12,Disco SSD,8,Monterrey,Almacenamiento,1500,12000
+2026-12-13,Mouse,1,Monterrey,Accesorios,350,350
+2026-12-14,Laptop,4,Ciudad de México,Computadoras,18000,72000
+2026-12-15,Monitor,6,Monterrey,Pantallas,4500,27000
+2026-12-16,Memoria RAM,9,Ciudad de México,Componentes,1200,10800
+2026-12-17,Memoria RAM,2,Guadalajara,Componentes,1200,2400
+2026-12-18,Teclado,1,Guadalajara,Accesorios,700,700
+2026-12-19,Monitor,10,Guadalajara,Pantallas,4500,45000
+2026-12-20,Memoria RAM,2,Guadalajara,Componentes,1200,2400
+2026-12-21,Monitor,7,Monterrey,Pantallas,4500,31500
+2026-12-22,Mouse,3,Ciudad de México,Accesorios,350,1050
+2026-12-23,Teclado,10,Ciudad de México,Accesorios,700,7000
+2026-12-24,Monitor,2,Ciudad de México,Pantallas,4500,9000
+2026-12-25,Laptop,7,Guadalajara,Computadoras,18000,126000
+2026-12-26,Laptop,2,Guadalajara,Computadoras,18000,36000
+2026-12-27,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2026-12-28,Teclado,7,Guadalajara,Accesorios,700,4900
+2026-12-29,Teclado,4,Ciudad de México,Accesorios,700,2800
+2026-12-30,Impresora,1,Ciudad de México,Perifericos,3200,3200
+2026-12-31,Monitor,5,Ciudad de México,Pantallas,4500,22500
+2027-01-01,Teclado,9,Ciudad de México,Accesorios,700,6300
+2027-01-02,Laptop,8,Ciudad de México,Computadoras,18000,144000
+2027-01-03,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2027-01-04,Memoria RAM,10,Ciudad de México,Componentes,1200,12000
+2027-01-05,Mouse,9,Guadalajara,Accesorios,350,3150
+2027-01-06,Teclado,7,Ciudad de México,Accesorios,700,4900
+2027-01-07,Monitor,4,Ciudad de México,Pantallas,4500,18000
+2027-01-08,Impresora,5,Guadalajara,Perifericos,3200,16000
+2027-01-09,Impresora,1,Guadalajara,Perifericos,3200,3200
+2027-01-10,Monitor,1,Guadalajara,Pantallas,4500,4500
+2027-01-11,Disco SSD,3,Ciudad de México,Almacenamiento,1500,4500
+2027-01-12,Tablet,8,Monterrey,Moviles,8500,68000
+2027-01-13,Mouse,2,Monterrey,Accesorios,350,700
+2027-01-14,Impresora,4,Guadalajara,Perifericos,3200,12800
+2027-01-15,Teclado,2,Monterrey,Accesorios,700,1400
+2027-01-16,Mouse,5,Guadalajara,Accesorios,350,1750
+2027-01-17,Teclado,9,Ciudad de México,Accesorios,700,6300
+2027-01-18,Disco SSD,1,Monterrey,Almacenamiento,1500,1500
+2027-01-19,Laptop,5,Ciudad de México,Computadoras,18000,90000
+2027-01-20,Mouse,9,Monterrey,Accesorios,350,3150
+2027-01-21,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2027-01-22,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-01-23,Mouse,8,Ciudad de México,Accesorios,350,2800
+2027-01-24,Mouse,4,Ciudad de México,Accesorios,350,1400
+2027-01-25,Mouse,10,Monterrey,Accesorios,350,3500
+2027-01-26,Tablet,5,Ciudad de México,Moviles,8500,42500
+2027-01-27,Mouse,5,Ciudad de México,Accesorios,350,1750
+2027-01-28,Teclado,6,Ciudad de México,Accesorios,700,4200
+2027-01-29,Laptop,7,Monterrey,Computadoras,18000,126000
+2027-01-30,Disco SSD,8,Monterrey,Almacenamiento,1500,12000
+2027-01-31,Monitor,8,Ciudad de México,Pantallas,4500,36000
+2027-02-01,Mouse,2,Ciudad de México,Accesorios,350,700
+2027-02-02,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-02-03,Mouse,7,Monterrey,Accesorios,350,2450
+2027-02-04,Impresora,4,Ciudad de México,Perifericos,3200,12800
+2027-02-05,Teclado,4,Ciudad de México,Accesorios,700,2800
+2027-02-06,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2027-02-07,Memoria RAM,4,Guadalajara,Componentes,1200,4800
+2027-02-08,Monitor,6,Monterrey,Pantallas,4500,27000
+2027-02-09,Laptop,5,Guadalajara,Computadoras,18000,90000
+2027-02-10,Impresora,3,Monterrey,Perifericos,3200,9600
+2027-02-11,Impresora,10,Monterrey,Perifericos,3200,32000
+2027-02-12,Laptop,2,Monterrey,Computadoras,18000,36000
+2027-02-13,Monitor,9,Monterrey,Pantallas,4500,40500
+2027-02-14,Mouse,10,Monterrey,Accesorios,350,3500
+2027-02-15,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-02-16,Laptop,1,Monterrey,Computadoras,18000,18000
+2027-02-17,Memoria RAM,10,Guadalajara,Componentes,1200,12000
+2027-02-18,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2027-02-19,Teclado,8,Ciudad de México,Accesorios,700,5600
+2027-02-20,Laptop,6,Guadalajara,Computadoras,18000,108000
+2027-02-21,Teclado,5,Guadalajara,Accesorios,700,3500
+2027-02-22,Memoria RAM,5,Guadalajara,Componentes,1200,6000
+2027-02-23,Monitor,6,Guadalajara,Pantallas,4500,27000
+2027-02-24,Mouse,7,Monterrey,Accesorios,350,2450
+2027-02-25,Laptop,1,Ciudad de México,Computadoras,18000,18000
+2027-02-26,Disco SSD,9,Monterrey,Almacenamiento,1500,13500
+2027-02-27,Memoria RAM,3,Ciudad de México,Componentes,1200,3600
+2027-02-28,Memoria RAM,4,Ciudad de México,Componentes,1200,4800
+2027-03-01,Disco SSD,10,Guadalajara,Almacenamiento,1500,15000
+2027-03-02,Tablet,1,Monterrey,Moviles,8500,8500
+2027-03-03,Memoria RAM,10,Guadalajara,Componentes,1200,12000
+2027-03-04,Impresora,3,Monterrey,Perifericos,3200,9600
+2027-03-05,Monitor,2,Ciudad de México,Pantallas,4500,9000
+2027-03-06,Laptop,2,Guadalajara,Computadoras,18000,36000
+2027-03-07,Disco SSD,1,Guadalajara,Almacenamiento,1500,1500
+2027-03-08,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2027-03-09,Disco SSD,3,Ciudad de México,Almacenamiento,1500,4500
+2027-03-10,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2027-03-11,Teclado,6,Guadalajara,Accesorios,700,4200
+2027-03-12,Laptop,8,Monterrey,Computadoras,18000,144000
+2027-03-13,Tablet,9,Guadalajara,Moviles,8500,76500
+2027-03-14,Laptop,9,Monterrey,Computadoras,18000,162000
+2027-03-15,Laptop,4,Guadalajara,Computadoras,18000,72000
+2027-03-16,Tablet,5,Guadalajara,Moviles,8500,42500
+2027-03-17,Monitor,2,Ciudad de México,Pantallas,4500,9000
+2027-03-18,Memoria RAM,9,Monterrey,Componentes,1200,10800
+2027-03-19,Laptop,8,Guadalajara,Computadoras,18000,144000
+2027-03-20,Tablet,3,Guadalajara,Moviles,8500,25500
+2027-03-21,Impresora,9,Ciudad de México,Perifericos,3200,28800
+2027-03-22,Teclado,3,Ciudad de México,Accesorios,700,2100
+2027-03-23,Teclado,9,Monterrey,Accesorios,700,6300
+2027-03-24,Laptop,2,Guadalajara,Computadoras,18000,36000
+2027-03-25,Monitor,10,Monterrey,Pantallas,4500,45000
+2027-03-26,Monitor,9,Guadalajara,Pantallas,4500,40500
+2027-03-27,Impresora,8,Monterrey,Perifericos,3200,25600
+2027-03-28,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2027-03-29,Teclado,5,Guadalajara,Accesorios,700,3500
+2027-03-30,Monitor,2,Monterrey,Pantallas,4500,9000
+2027-03-31,Laptop,8,Ciudad de México,Computadoras,18000,144000
+2027-04-01,Disco SSD,6,Ciudad de México,Almacenamiento,1500,9000
+2027-04-02,Monitor,8,Monterrey,Pantallas,4500,36000
+2027-04-03,Tablet,5,Guadalajara,Moviles,8500,42500
+2027-04-04,Disco SSD,10,Guadalajara,Almacenamiento,1500,15000
+2027-04-05,Memoria RAM,2,Ciudad de México,Componentes,1200,2400
+2027-04-06,Monitor,6,Guadalajara,Pantallas,4500,27000
+2027-04-07,Teclado,5,Guadalajara,Accesorios,700,3500
+2027-04-08,Mouse,5,Guadalajara,Accesorios,350,1750
+2027-04-09,Disco SSD,1,Ciudad de México,Almacenamiento,1500,1500
+2027-04-10,Memoria RAM,2,Monterrey,Componentes,1200,2400
+2027-04-11,Impresora,8,Guadalajara,Perifericos,3200,25600
+2027-04-12,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2027-04-13,Teclado,10,Ciudad de México,Accesorios,700,7000
+2027-04-14,Monitor,3,Monterrey,Pantallas,4500,13500
+2027-04-15,Laptop,8,Guadalajara,Computadoras,18000,144000
+2027-04-16,Monitor,8,Guadalajara,Pantallas,4500,36000
+2027-04-17,Teclado,2,Monterrey,Accesorios,700,1400
+2027-04-18,Impresora,8,Monterrey,Perifericos,3200,25600
+2027-04-19,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2027-04-20,Impresora,6,Ciudad de México,Perifericos,3200,19200
+2027-04-21,Disco SSD,8,Monterrey,Almacenamiento,1500,12000
+2027-04-22,Memoria RAM,3,Guadalajara,Componentes,1200,3600
+2027-04-23,Laptop,8,Ciudad de México,Computadoras,18000,144000
+2027-04-24,Disco SSD,1,Ciudad de México,Almacenamiento,1500,1500
+2027-04-25,Impresora,9,Guadalajara,Perifericos,3200,28800
+2027-04-26,Impresora,9,Ciudad de México,Perifericos,3200,28800
+2027-04-27,Mouse,5,Guadalajara,Accesorios,350,1750
+2027-04-28,Mouse,10,Guadalajara,Accesorios,350,3500
+2027-04-29,Disco SSD,4,Guadalajara,Almacenamiento,1500,6000
+2027-04-30,Tablet,6,Monterrey,Moviles,8500,51000
+2027-05-01,Disco SSD,7,Monterrey,Almacenamiento,1500,10500
+2027-05-02,Mouse,5,Monterrey,Accesorios,350,1750
+2027-05-03,Impresora,10,Guadalajara,Perifericos,3200,32000
+2027-05-04,Teclado,9,Guadalajara,Accesorios,700,6300
+2027-05-05,Disco SSD,3,Monterrey,Almacenamiento,1500,4500
+2027-05-06,Impresora,7,Ciudad de México,Perifericos,3200,22400
+2027-05-07,Teclado,10,Guadalajara,Accesorios,700,7000
+2027-05-08,Teclado,10,Ciudad de México,Accesorios,700,7000
+2027-05-09,Mouse,5,Ciudad de México,Accesorios,350,1750
+2027-05-10,Disco SSD,7,Guadalajara,Almacenamiento,1500,10500
+2027-05-11,Monitor,2,Guadalajara,Pantallas,4500,9000
+2027-05-12,Laptop,4,Ciudad de México,Computadoras,18000,72000
+2027-05-13,Mouse,2,Ciudad de México,Accesorios,350,700
+2027-05-14,Mouse,7,Monterrey,Accesorios,350,2450
+2027-05-15,Monitor,2,Monterrey,Pantallas,4500,9000
+2027-05-16,Laptop,1,Guadalajara,Computadoras,18000,18000
+2027-05-17,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-05-18,Tablet,1,Monterrey,Moviles,8500,8500
+2027-05-19,Disco SSD,8,Monterrey,Almacenamiento,1500,12000
+2027-05-20,Tablet,2,Monterrey,Moviles,8500,17000
+2027-05-21,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2027-05-22,Memoria RAM,3,Guadalajara,Componentes,1200,3600
+2027-05-23,Mouse,6,Monterrey,Accesorios,350,2100
+2027-05-24,Laptop,3,Ciudad de México,Computadoras,18000,54000
+2027-05-25,Mouse,7,Ciudad de México,Accesorios,350,2450
+2027-05-26,Teclado,10,Ciudad de México,Accesorios,700,7000
+2027-05-27,Mouse,9,Monterrey,Accesorios,350,3150
+2027-05-28,Mouse,2,Monterrey,Accesorios,350,700
+2027-05-29,Impresora,5,Guadalajara,Perifericos,3200,16000
+2027-05-30,Impresora,6,Monterrey,Perifericos,3200,19200
+2027-05-31,Impresora,4,Monterrey,Perifericos,3200,12800
+2027-06-01,Tablet,4,Ciudad de México,Moviles,8500,34000
+2027-06-02,Teclado,4,Guadalajara,Accesorios,700,2800
+2027-06-03,Memoria RAM,2,Monterrey,Componentes,1200,2400
+2027-06-04,Memoria RAM,4,Monterrey,Componentes,1200,4800
+2027-06-05,Impresora,1,Ciudad de México,Perifericos,3200,3200
+2027-06-06,Laptop,6,Ciudad de México,Computadoras,18000,108000
+2027-06-07,Tablet,1,Monterrey,Moviles,8500,8500
+2027-06-08,Monitor,10,Guadalajara,Pantallas,4500,45000
+2027-06-09,Laptop,6,Guadalajara,Computadoras,18000,108000
+2027-06-10,Disco SSD,1,Ciudad de México,Almacenamiento,1500,1500
+2027-06-11,Disco SSD,6,Ciudad de México,Almacenamiento,1500,9000
+2027-06-12,Laptop,10,Monterrey,Computadoras,18000,180000
+2027-06-13,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2027-06-14,Monitor,2,Monterrey,Pantallas,4500,9000
+2027-06-15,Monitor,2,Guadalajara,Pantallas,4500,9000
+2027-06-16,Tablet,4,Guadalajara,Moviles,8500,34000
+2027-06-17,Monitor,3,Monterrey,Pantallas,4500,13500
+2027-06-18,Disco SSD,4,Ciudad de México,Almacenamiento,1500,6000
+2027-06-19,Teclado,7,Guadalajara,Accesorios,700,4900
+2027-06-20,Impresora,1,Ciudad de México,Perifericos,3200,3200
+2027-06-21,Monitor,6,Guadalajara,Pantallas,4500,27000
+2027-06-22,Tablet,3,Monterrey,Moviles,8500,25500
+2027-06-23,Disco SSD,10,Monterrey,Almacenamiento,1500,15000
+2027-06-24,Teclado,7,Monterrey,Accesorios,700,4900
+2027-06-25,Mouse,10,Guadalajara,Accesorios,350,3500
+2027-06-26,Mouse,2,Ciudad de México,Accesorios,350,700
+2027-06-27,Teclado,2,Ciudad de México,Accesorios,700,1400
+2027-06-28,Disco SSD,4,Ciudad de México,Almacenamiento,1500,6000
+2027-06-29,Tablet,1,Guadalajara,Moviles,8500,8500
+2027-06-30,Teclado,3,Guadalajara,Accesorios,700,2100
+2027-07-01,Impresora,9,Guadalajara,Perifericos,3200,28800
+2027-07-02,Impresora,7,Guadalajara,Perifericos,3200,22400
+2027-07-03,Mouse,7,Guadalajara,Accesorios,350,2450
+2027-07-04,Monitor,4,Ciudad de México,Pantallas,4500,18000
+2027-07-05,Tablet,2,Guadalajara,Moviles,8500,17000
+2027-07-06,Mouse,4,Guadalajara,Accesorios,350,1400
+2027-07-07,Monitor,6,Ciudad de México,Pantallas,4500,27000
+2027-07-08,Monitor,3,Guadalajara,Pantallas,4500,13500
+2027-07-09,Memoria RAM,1,Ciudad de México,Componentes,1200,1200
+2027-07-10,Impresora,8,Ciudad de México,Perifericos,3200,25600
+2027-07-11,Disco SSD,5,Monterrey,Almacenamiento,1500,7500
+2027-07-12,Laptop,5,Monterrey,Computadoras,18000,90000
+2027-07-13,Disco SSD,4,Monterrey,Almacenamiento,1500,6000
+2027-07-14,Laptop,6,Monterrey,Computadoras,18000,108000
+2027-07-15,Teclado,3,Guadalajara,Accesorios,700,2100
+2027-07-16,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-07-17,Monitor,5,Ciudad de México,Pantallas,4500,22500
+2027-07-18,Tablet,3,Guadalajara,Moviles,8500,25500
+2027-07-19,Laptop,1,Monterrey,Computadoras,18000,18000
+2027-07-20,Disco SSD,10,Ciudad de México,Almacenamiento,1500,15000
+2027-07-21,Monitor,6,Guadalajara,Pantallas,4500,27000
+2027-07-22,Laptop,2,Guadalajara,Computadoras,18000,36000
+2027-07-23,Laptop,3,Monterrey,Computadoras,18000,54000
+2027-07-24,Memoria RAM,1,Guadalajara,Componentes,1200,1200
+2027-07-25,Laptop,9,Ciudad de México,Computadoras,18000,162000
+2027-07-26,Tablet,8,Guadalajara,Moviles,8500,68000
+2027-07-27,Impresora,2,Ciudad de México,Perifericos,3200,6400
+2027-07-28,Tablet,8,Guadalajara,Moviles,8500,68000
+2027-07-29,Mouse,9,Monterrey,Accesorios,350,3150
+2027-07-30,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2027-07-31,Impresora,5,Guadalajara,Perifericos,3200,16000
+2027-08-01,Memoria RAM,8,Guadalajara,Componentes,1200,9600
+2027-08-02,Impresora,2,Guadalajara,Perifericos,3200,6400
+2027-08-03,Impresora,4,Ciudad de México,Perifericos,3200,12800
+2027-08-04,Disco SSD,7,Ciudad de México,Almacenamiento,1500,10500
+2027-08-05,Impresora,3,Ciudad de México,Perifericos,3200,9600
+2027-08-06,Memoria RAM,5,Monterrey,Componentes,1200,6000
+2027-08-07,Tablet,8,Monterrey,Moviles,8500,68000
+2027-08-08,Impresora,10,Ciudad de México,Perifericos,3200,32000
+2027-08-09,Teclado,3,Guadalajara,Accesorios,700,2100
+2027-08-10,Monitor,4,Monterrey,Pantallas,4500,18000
+2027-08-11,Impresora,9,Ciudad de México,Perifericos,3200,28800
+2027-08-12,Monitor,7,Guadalajara,Pantallas,4500,31500
+2027-08-13,Teclado,1,Monterrey,Accesorios,700,700
+2027-08-14,Teclado,4,Guadalajara,Accesorios,700,2800
+2027-08-15,Monitor,4,Guadalajara,Pantallas,4500,18000
+2027-08-16,Laptop,9,Guadalajara,Computadoras,18000,162000
+2027-08-17,Mouse,6,Guadalajara,Accesorios,350,2100
+2027-08-18,Disco SSD,9,Monterrey,Almacenamiento,1500,13500
+2027-08-19,Laptop,6,Monterrey,Computadoras,18000,108000
+2027-08-20,Laptop,6,Monterrey,Computadoras,18000,108000
+2027-08-21,Tablet,5,Ciudad de México,Moviles,8500,42500
+2027-08-22,Disco SSD,5,Monterrey,Almacenamiento,1500,7500
+2027-08-23,Disco SSD,2,Guadalajara,Almacenamiento,1500,3000
+2027-08-24,Laptop,8,Monterrey,Computadoras,18000,144000
+2027-08-25,Impresora,8,Guadalajara,Perifericos,3200,25600
+2027-08-26,Tablet,1,Ciudad de México,Moviles,8500,8500
+2027-08-27,Tablet,8,Guadalajara,Moviles,8500,68000
+2027-08-28,Teclado,5,Guadalajara,Accesorios,700,3500
+2027-08-29,Memoria RAM,2,Guadalajara,Componentes,1200,2400
+2027-08-30,Disco SSD,2,Ciudad de México,Almacenamiento,1500,3000
+2027-08-31,Laptop,6,Monterrey,Computadoras,18000,108000
+2027-09-01,Teclado,9,Monterrey,Accesorios,700,6300
+2027-09-02,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2027-09-03,Mouse,6,Guadalajara,Accesorios,350,2100
+2027-09-04,Memoria RAM,9,Monterrey,Componentes,1200,10800
+2027-09-05,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2027-09-06,Memoria RAM,6,Monterrey,Componentes,1200,7200
+2027-09-07,Tablet,3,Ciudad de México,Moviles,8500,25500
+2027-09-08,Monitor,8,Guadalajara,Pantallas,4500,36000
+2027-09-09,Memoria RAM,9,Monterrey,Componentes,1200,10800
+2027-09-10,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2027-09-11,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-09-12,Memoria RAM,6,Monterrey,Componentes,1200,7200
+2027-09-13,Mouse,6,Monterrey,Accesorios,350,2100
+2027-09-14,Monitor,4,Monterrey,Pantallas,4500,18000
+2027-09-15,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2027-09-16,Mouse,10,Guadalajara,Accesorios,350,3500
+2027-09-17,Memoria RAM,8,Ciudad de México,Componentes,1200,9600
+2027-09-18,Mouse,2,Ciudad de México,Accesorios,350,700
+2027-09-19,Monitor,1,Ciudad de México,Pantallas,4500,4500
+2027-09-20,Mouse,2,Guadalajara,Accesorios,350,700
+2027-09-21,Monitor,1,Monterrey,Pantallas,4500,4500
+2027-09-22,Monitor,1,Monterrey,Pantallas,4500,4500
+2027-09-23,Impresora,9,Monterrey,Perifericos,3200,28800
+2027-09-24,Laptop,1,Guadalajara,Computadoras,18000,18000
+2027-09-25,Monitor,4,Monterrey,Pantallas,4500,18000
+2027-09-26,Memoria RAM,10,Guadalajara,Componentes,1200,12000
+2027-09-27,Teclado,6,Monterrey,Accesorios,700,4200
